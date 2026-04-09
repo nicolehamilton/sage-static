@@ -1,0 +1,42 @@
+# Sage Weight
+
+> Sage is a free GLP-1 medication tracker for iPhone, built by a GLP-1 user for GLP-1 users. It provides dose tracking, weight trend analysis, smart weight-loss projections, milestone recognition, and dose efficacy comparisons — all in one app. Sage is compatible with Ozempic®, Wegovy®, Mounjaro®, Retatrutide, Rybelsus®, and Zepbound® (semaglutide and tirzepatide medications).
+
+Sage is developed and published by Sage Quant, Inc. The app is free to download on the App Store. Sage is for informational purposes only and does not provide medical advice.
+
+## App
+
+- [Download Sage on the App Store](https://apps.apple.com/app/apple-store/id6743380798?pt=127245464&ct=website&mt=8): Free iPhone app for tracking GLP-1 medication doses, weight progress, and treatment efficacy.
+
+## Key Features
+
+- Dose tracking: Log GLP-1 injections and get an instant summary of how each dose performed
+- Weight trend analysis: Visualize weight loss progress over time with smart projections
+- Dose efficacy comparison: See your weekly weight loss rate by dosage to measure medication effectiveness
+- Milestone recognition: Automatically highlights meaningful progress milestones to keep users motivated
+- Dose reminders: Scheduled reminders to prevent missed doses
+
+## Medication Compatibility
+
+- [Ozempic Tracker](https://www.sageweight.com/ozempic-tracker): For users on Ozempic® (semaglutide, by Novo Nordisk)
+- [Wegovy Tracker](https://www.sageweight.com/wegovy-tracker): For users on Wegovy® (semaglutide, by Novo Nordisk)
+- [Mounjaro Tracker](https://www.sageweight.com/mounjaro-tracker): For users on Mounjaro® (tirzepatide, by Eli Lilly)
+- [Zepbound Tracker](https://www.sageweight.com/zepbound-tracker): For users on Zepbound® (tirzepatide, by Eli Lilly)
+- [Semaglutide Tracker](https://www.sageweight.com/semaglutide-tracker): For users on semaglutide (including compounded versions)
+- [Tirzepatide Tracker](https://www.sageweight.com/tirzepatide-tracker): For users on tirzepatide (including compounded versions)
+
+## Support & Legal
+
+- [Help Center](https://help.sageweight.com/): FAQs and support documentation
+- [Changelog](https://changelog.sageweight.com/): App version history and feature updates
+- [Privacy Policy](https://www.sageweight.com/privacy-policy): How Sage handles user data
+- [Terms of Service](https://www.sageweight.com/terms): Terms governing use of the app and website
+
+## Contact
+
+- Support email: support@sageweight.com
+- Community: https://discord.gg/yXRqbcz2
+
+## Company
+
+Sage Quant, Inc. — Founded by Nicole Hamilton, a GLP-1 user and product designer. Sage is independent and not affiliated with, endorsed by, or sponsored by Novo Nordisk or Eli Lilly.
